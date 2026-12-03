@@ -16,9 +16,9 @@
 
             // Crear la conexión
             $servername = "mysql";
-            $database = "dwes";
-            $username = "dwes";
-            $password = "dwes";
+            $database = "junibaso";
+            $username = "junibaso";
+            $password = "junibaso";
             $conn = new mysqli($servername, $username, $password, $database);
 
             // comprobar conexión
